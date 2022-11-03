@@ -1,0 +1,3 @@
+Welcome to the Screeps-beginner-first-time-script wiki!
+
+Here I will attempt to break down my thought process and where I see the repository going page by page. I will attempt to reference through each itteration of the code to allow beginners who may find this the ability to follow along as this is largely where documentation and youtube videos ended for me. I was able to get to this 1.1 version and by then I was in the deep end and had already found several issues with what was available readily on youtube and in other peoples code on the internet. 
